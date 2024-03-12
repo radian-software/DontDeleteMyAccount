@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.intuitiveexplanations.dontdeletemyaccount"
+    namespace = "com.intuitiveexplanations.appthatdoesnotdoanything"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.intuitiveexplanations.dontdeletemyaccount"
+        applicationId = "com.intuitiveexplanations.appthatdoesnotdoanything"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

@@ -1,4 +1,4 @@
-package com.intuitiveexplanations.dontdeletemyaccount
+package com.intuitiveexplanations.appthatdoesnotdoanything
 
 import org.junit.Test
 

@@ -1,4 +1,4 @@
-package com.intuitiveexplanations.dontdeletemyaccount.ui.theme
+package com.intuitiveexplanations.appthatdoesnotdoanything.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
