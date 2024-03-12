@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Don't Delete My Account"
+rootProject.name = "App That Does Not Do Anything"
 include(":app")
